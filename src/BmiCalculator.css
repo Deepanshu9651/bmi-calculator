@@ -1,0 +1,107 @@
+/* BmiCalculator.css */
+.container {
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 40px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  backdrop-filter: blur(10px);
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+h1 {
+  color: #333;
+  font-size: 2.5em;
+  margin-bottom: 30px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.input-group {
+  margin: 20px 0;
+  position: relative;
+}
+
+.input-group label {
+  font-size: 18px;
+  color: #555;
+  display: block;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.input-group input {
+  padding: 15px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  font-size: 18px;
+  width: 100%;
+  box-sizing: border-box;
+  transition: all 0.3s ease;
+  background: #f8f9fa;
+  color: #333;
+}
+
+.input-group input::placeholder {
+  color: #999;
+}
+
+.input-group input:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 10px rgba(102, 126, 234, 0.3);
+  outline: none;
+}
+
+button {
+  padding: 15px 30px;
+  background: linear-gradient(45deg, #667eea, #764ba2);
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+.result {
+  margin-top: 30px;
+  padding: 20px;
+  background: linear-gradient(45deg, #f093fb 0%, #f5576c 100%);
+  border-radius: 15px;
+  color: white;
+  animation: slideIn 0.5s ease-in-out;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.result h3 {
+  margin: 10px 0;
+  font-size: 1.5em;
+}
+
+.underweight { background: linear-gradient(45deg, #ffecd2 0%, #fcb69f 100%); color: #333; }
+.normal { background: linear-gradient(45deg, #a8edea 0%, #fed6e3 100%); color: #333; }
+.overweight { background: linear-gradient(45deg, #ff9a9e 0%, #fecfef 100%); color: #333; }
+.obesity { background: linear-gradient(45deg, #ff6b6b 0%, #ffa726 100%); color: white; }
